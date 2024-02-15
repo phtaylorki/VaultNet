@@ -1,0 +1,29 @@
+{
+  "name": "vaultnet",
+  "version": "0.1.0",
+  "description": "Decentralized API Key Management System based on FHE and MPC",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "dev": "cd frontend && npm run dev",
+    "build": "hardhat compile && cd frontend && npm run build"
+  },
+  "keywords": [
+    "blockchain",
+    "encryption",
+    "api-key-management",
+    "fhe",
+    "mpc",
+    "decentralized"
+  ],
+  "author": "VaultNet Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
+
