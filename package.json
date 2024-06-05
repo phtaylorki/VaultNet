@@ -1,6 +1,6 @@
 {
   "name": "vaultnet",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Decentralized API Key Management System based on FHE and MPC",
   "private": true,
   "scripts": {
