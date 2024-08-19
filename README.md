@@ -8,14 +8,14 @@ VaultNet allows developers and organizations to securely store API keys on-chain
 
 **Project Goal:** Build a decentralized, auditable, secure and transparent API key custody infrastructure.
 
-## Features
+## Key Features
 
-- **Advanced Encryption**: AES-256 + FHE encryption layer
-- **Secret Sharing**: Shamir Secret Sharing for distributed storage
-- **Access Control**: EIP-712 signature-based authorization
-- **Usage Billing**: Automated payment and revenue distribution
-- **Node Network**: Decentralized MPC node system with reputation tracking
-- **Fully Auditable**: All events recorded on-chain
+- **🔐 Advanced Encryption**: Triple-layer security with AES-256, FHE, and Shamir Secret Sharing
+- **✅ Access Control**: EIP-712 signature-based authorization with time-based expiration
+- **💰 Usage Billing**: Automated payment processing and fair revenue distribution
+- **🌐 Node Network**: Decentralized MPC nodes with reputation-based rewards
+- **📊 Fully Auditable**: All operations transparently recorded on-chain
+- **⚡ High Performance**: Optimized gas usage and efficient data structures
 
 ## Architecture
 
