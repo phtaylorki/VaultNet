@@ -1,0 +1,15 @@
+{
+  "extends": "solhint:recommended",
+  "rules": {
+    "compiler-version": ["error", "^0.8.20"],
+    "func-visibility": ["warn", { "ignoreConstructors": true }],
+    "max-line-length": ["warn", 120],
+    "no-empty-blocks": "warn",
+    "no-unused-vars": "warn",
+    "not-rely-on-time": "off",
+    "avoid-low-level-calls": "warn",
+    "avoid-sha3": "warn",
+    "reason-string": ["warn", { "maxLength": 64 }]
+  }
+}
+
