@@ -7,7 +7,8 @@ import "@openzeppelin/contracts/access/Ownable.sol";
 /**
  * @title VaultToken
  * @dev Native ERC20 token for VaultNet ecosystem
- * Used for node staking, billing, and governance
+ * @notice This token is used for node staking, billing, and future governance
+ * @author VaultNet Team
  */
 contract VaultToken is ERC20, Ownable {
     uint256 public constant INITIAL_SUPPLY = 1_000_000_000 * 10**18; // 1 billion tokens
