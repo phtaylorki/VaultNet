@@ -42,7 +42,88 @@ VaultNet allows developers and organizations to securely store API keys on-chain
 
 ## Getting Started
 
-Coming soon...
+### Installation
+
+```bash
+git clone https://github.com/phtaylorki/VaultNet.git
+cd VaultNet
+npm install
+```
+
+### Compile Contracts
+
+```bash
+npm run compile
+```
+
+### Run Tests
+
+```bash
+npm test
+```
+
+### Deploy Locally
+
+```bash
+# Start local Hardhat node
+npx hardhat node
+
+# In another terminal, deploy contracts
+npx hardhat run scripts/deploy.js --network localhost
+```
+
+### Quick Start Example
+
+```javascript
+const { VaultNetSDK } = require('vaultnet-sdk');
+const { ethers } = require('ethers');
+
+// Initialize
+const provider = new ethers.JsonRpcProvider('http://localhost:8545');
+const signer = new ethers.Wallet('YOUR_PRIVATE_KEY', provider);
+
+const sdk = new VaultNetSDK(provider, contractAddresses);
+await sdk.connect(signer);
+
+// Store a key
+const keyData = {
+  keyId: ethers.id('my-api-key'),
+  encryptedData: ethers.toUtf8Bytes('encrypted-data'),
+  shards: [ethers.id('s1'), ethers.id('s2'), ethers.id('s3')],
+  expiry: Math.floor(Date.now() / 1000) + 86400 * 30,
+  metadata: 'My API Key'
+};
+
+await sdk.storeKey(keyData);
+console.log('Key stored successfully!');
+```
+
+## Documentation
+
+- [Architecture Overview](./docs/ARCHITECTURE.md)
+- [API Documentation](./docs/API.md)
+- [Deployment Guide](./docs/DEPLOYMENT.md)
+- [Security Policy](./docs/SECURITY.md)
+- [Contributing Guidelines](./CONTRIBUTING.md)
+
+## Use Cases
+
+### For Developers
+- Securely store API keys for AI services (OpenAI, Anthropic, etc.)
+- Share API access without exposing keys
+- Monetize API key access with automatic billing
+- Audit and track API usage
+
+### For Enterprises
+- Centralized API key management
+- Multi-tenant access control
+- Compliance and audit trails
+- Cost allocation and tracking
+
+### For Node Operators
+- Earn rewards by running MPC nodes
+- Stake VAULT tokens
+- Build reputation in the network
 
 ## License
 
