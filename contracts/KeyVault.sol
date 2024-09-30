@@ -7,7 +7,8 @@ import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 /**
  * @title KeyVault
  * @dev Stores encrypted API keys using FHE encryption
- * Keys are stored with metadata and ownership information
+ * @notice Keys are stored with metadata, ownership, and expiration information
+ * @author VaultNet Team
  */
 contract KeyVault is Ownable, ReentrancyGuard {
     struct EncryptedKey {
