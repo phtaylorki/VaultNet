@@ -8,6 +8,8 @@ import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 /**
  * @title NodeRegistry
  * @dev Manages MPC node registration, staking, and reputation system
+ * @notice Nodes must stake VAULT tokens and maintain reputation scores
+ * @author VaultNet Team
  */
 contract NodeRegistry is Ownable, ReentrancyGuard {
     IERC20 public vaultToken;
