@@ -20,7 +20,8 @@ interface IKeyVault {
 /**
  * @title AccessController
  * @dev Manages authorization and access control for API keys
- * Uses EIP-712 signatures for secure authorization
+ * @notice Uses EIP-712 typed signatures for secure, verifiable authorization
+ * @author VaultNet Team
  */
 contract AccessController is Ownable, ReentrancyGuard, EIP712 {
     using ECDSA for bytes32;
