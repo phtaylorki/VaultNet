@@ -30,7 +30,8 @@ interface IKeyVault {
 /**
  * @title UsageBilling
  * @dev Manages billing and revenue distribution for API key usage
- * Revenue split: 70% creator, 20% nodes, 10% treasury
+ * @notice Implements fair revenue distribution: 70% creator, 20% nodes, 10% treasury
+ * @author VaultNet Team
  */
 contract UsageBilling is Ownable, ReentrancyGuard {
     IERC20 public vaultToken;
