@@ -6,9 +6,15 @@
   "scripts": {
     "compile": "hardhat compile",
     "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
     "deploy": "hardhat run scripts/deploy.js",
+    "deploy:local": "hardhat run scripts/setup-local.js --network localhost",
+    "verify": "hardhat run scripts/verify-contracts.js",
+    "check": "hardhat run scripts/check-deployment.js",
     "dev": "cd frontend && npm run dev",
-    "build": "hardhat compile && cd frontend && npm run build"
+    "build": "hardhat compile && cd frontend && npm run build",
+    "node": "hardhat node",
+    "clean": "hardhat clean"
   },
   "keywords": [
     "blockchain",
