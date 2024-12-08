@@ -1,6 +1,9 @@
 # VaultNet SDK
 
-JavaScript/TypeScript SDK for interacting with VaultNet smart contracts.
+Official JavaScript/TypeScript SDK for interacting with VaultNet smart contracts.
+
+[![npm version](https://badge.fury.io/js/%40vaultnet%2Fsdk.svg)](https://www.npmjs.com/package/@vaultnet/sdk)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Installation
 
