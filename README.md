@@ -1,5 +1,9 @@
 # VaultNet - Decentralized API Key Management System
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Build Status](https://img.shields.io/github/workflow/status/phtaylorki/VaultNet/Test)](https://github.com/phtaylorki/VaultNet/actions)
+[![Coverage](https://img.shields.io/codecov/c/github/phtaylorki/VaultNet)](https://codecov.io/gh/phtaylorki/VaultNet)
+
 VaultNet is a decentralized API key storage and access control protocol based on FHE (Fully Homomorphic Encryption) and MPC (Multi-Party Computation).
 
 ## Overview
