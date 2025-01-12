@@ -1,0 +1,20 @@
+# VaultNet Code Owners
+
+# Global owners
+* @phtaylorki
+
+# Smart contracts
+/contracts/ @phtaylorki @Gahaok
+
+# Tests
+/test/ @San04629dyNora @Peteriess
+
+# SDK
+/sdk/ @phtaylorki @San04629dyNora
+
+# Documentation
+/docs/ @Peteriess
+
+# Scripts
+/scripts/ @Gahaok
+
