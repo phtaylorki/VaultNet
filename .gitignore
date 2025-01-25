@@ -55,3 +55,7 @@ lerna-debug.log*
 *.zip
 *.tar.gz
 
+# Deployment artifacts
+deployment.json
+deployments/
+
