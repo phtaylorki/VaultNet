@@ -1,0 +1,31 @@
+{
+  "name": "@vaultnet/sdk",
+  "version": "0.1.0",
+  "description": "JavaScript SDK for VaultNet - Decentralized API Key Management",
+  "main": "vaultnet-sdk.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "vaultnet",
+    "api-key",
+    "encryption",
+    "blockchain",
+    "ethereum",
+    "sdk"
+  ],
+  "author": "VaultNet Team",
+  "license": "MIT",
+  "peerDependencies": {
+    "ethers": "^6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phtaylorki/VaultNet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/phtaylorki/VaultNet/issues"
+  },
+  "homepage": "https://github.com/phtaylorki/VaultNet#readme"
+}
+
