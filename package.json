@@ -18,11 +18,15 @@
   },
   "keywords": [
     "blockchain",
+    "ethereum",
     "encryption",
     "api-key-management",
     "fhe",
     "mpc",
-    "decentralized"
+    "decentralized",
+    "web3",
+    "smart-contracts",
+    "security"
   ],
   "author": "VaultNet Team",
   "license": "MIT",
