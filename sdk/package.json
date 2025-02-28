@@ -9,10 +9,14 @@
   "keywords": [
     "vaultnet",
     "api-key",
+    "api-key-management",
     "encryption",
     "blockchain",
     "ethereum",
-    "sdk"
+    "sdk",
+    "web3",
+    "fhe",
+    "mpc"
   ],
   "author": "VaultNet Team",
   "license": "MIT",
