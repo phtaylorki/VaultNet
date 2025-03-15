@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+- Comprehensive usage examples
+- Enhanced contract documentation
+- Added glossary of terms
+- Improved README with badges
+
+### Configuration
+- Added GitHub Actions workflows
+- Configured Dependabot
+- Added code owners
+- Set up stale bot
+
+## [0.2.0] - 2025-01-15
+
 ### Added
 - Initial project structure
 - Core smart contracts (VaultToken, KeyVault, AccessController, NodeRegistry, UsageBilling)
