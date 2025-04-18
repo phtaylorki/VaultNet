@@ -1,0 +1,56 @@
+{
+  "projectName": "VaultNet",
+  "projectOwner": "phtaylorki",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "contributors": [
+    {
+      "login": "phtaylorki",
+      "name": "Taylor",
+      "avatar_url": "",
+      "profile": "https://github.com/phtaylorki",
+      "contributions": [
+        "code",
+        "doc",
+        "infra"
+      ]
+    },
+    {
+      "login": "San04629dyNora",
+      "name": "Nora",
+      "avatar_url": "",
+      "profile": "https://github.com/San04629dyNora",
+      "contributions": [
+        "code",
+        "test"
+      ]
+    },
+    {
+      "login": "Gahaok",
+      "name": "Gahaok",
+      "avatar_url": "",
+      "profile": "https://github.com/Gahaok",
+      "contributions": [
+        "code",
+        "doc"
+      ]
+    },
+    {
+      "login": "Peteriess",
+      "name": "Peter",
+      "avatar_url": "",
+      "profile": "https://github.com/Peteriess",
+      "contributions": [
+        "test",
+        "doc"
+      ]
+    }
+  ],
+  "contributorsPerLine": 7
+}
+
