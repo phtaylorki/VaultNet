@@ -125,6 +125,17 @@ console.log('Key stored successfully!');
 - Stake VAULT tokens
 - Build reputation in the network
 
+## Community
+
+- 🌐 Website: [vaultnet.io](https://vaultnet.io)
+- 💬 Discord: [discord.gg/vaultnet](https://discord.gg/vaultnet)
+- 🐦 Twitter: [@VaultNetHQ](https://twitter.com/VaultNetHQ)
+- 📧 Email: hello@vaultnet.io
+
+## Contributors
+
+This project exists thanks to all the people who contribute.
+
 ## License
 
 MIT
