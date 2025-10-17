@@ -31,7 +31,7 @@
   "author": "VaultNet Team",
   "license": "MIT",
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
     "@openzeppelin/contracts": "^5.0.0",
     "hardhat": "^2.19.0"
   }
